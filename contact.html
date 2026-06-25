@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cargo Logistics: Earth to Mars</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>Reliable Cargo Logistics: Earth to Mars</h1>
+        <img src="surfaceOfMars.jpg" alt="My Header Banner">
+    </header>
+
+    <nav>
+        <a id="navicon" href="#">
+            <i class="fa fa-bars"></i>
+        </a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Get a Shipping Quote</h2>
+        <p>Please fill out the form below and our team will get back to you within 24 hours.</p>
+
+        <form method="POST" action="https://dtran25005.ksshosting.com/">
+            <fieldset>
+                <legend>Contact Information</legend>
+
+                <label for="orgName">Organization/ Company Name</label>
+                <input type="text" name="orgName" id="orgName" required>
+
+                <label for="name">Full Name</label>
+                <input type="text" name="name" id="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="text" name="email" id="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" name="phone" id="phone" placeholder="(123) 456-7890" pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Shipment Details</legend>
+
+                <label for="cargo_type">Cargo Type</label>
+                <select name="cargo_type" id="cargo_type" required>
+                    <option value="">Select a Cargo Type</option>
+                    <option value="Standard">Standard Cargo</option>
+                    <option value="Priority">Priority Cargo</option>
+                    <option value="Hazardous">Hazardous Cargo</option>
+                    <option value="Return">Return Cargo (Mars to Earth)</option>
+                </select>
+
+                <label for="weight">Estimated Wight(kg)</label>
+                <input type="number" name="weight" id="weight" min="1" max="100000" placeholder="e.g. 5000" required>
+
+                <label for="rocket">Preferred Rocket</label>
+                <select name="rocket" id="rocket" required>
+                    <option value="">Select a Rocket</option>
+                    <option value="falcon">Falcon Heavy</option>
+                    <option value="starship">Starship Cargo</option>
+                    <option value="titanlift">TitanLift-X</option>
+                </select>
+
+                <label for="launch_date">Preferred Launch Window</label>
+                <input type="date" name="launch_date" id="launch_date" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+                <p>How did you hear about us?
+                    <input type="radio" name="referrer" id="Google" value="Google">
+                    <label class="radio" for="Google">Google</label>
+
+                    <input type="radio" name="referrer" id="Word" value="Word of Mouth">
+                    <label class="radio" for="Word">Word of Mouth</label>
+
+                    <input type="radio" name="referrer" id="Social" value="Social Media">
+                    <label class="radio" for="Social">Social Media</label>
+
+                    <input type="radio" name="referrer" id="Other" value="Other">
+                    <label class="radio" for="Other">Other</label>
+                </p>
+
+                <label for="comments">Questions/ Additional Notes</label>
+                <textarea name="comments" id="comments" placeholder="Describe your special requirements or any questions..."></textarea>
+
+                <input type="submit" id="submit" name="submit" value="Submit Your Quote Request">
+                <input type="reset" id="reset" name="reset" value="Reset Form">
+                <div style="clear: both;"></div>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 06/24/2026. 
+            Peter Tran. 
+        </p>
+    </footer>
+</body>
+
+</html>
+
